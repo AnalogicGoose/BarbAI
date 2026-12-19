@@ -1,4 +1,10 @@
-# BarbAI
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg" />
+    <img src="docs/assets/hero-light.svg" alt="BarbAI. Your assistant. Your hardware." width="100%" />
+  </picture>
+</p>
 
 A local-first AI assistant that runs entirely on your own hardware via
 `llama-cpp-python` — a fallback for when cloud tokens/credits run out or
