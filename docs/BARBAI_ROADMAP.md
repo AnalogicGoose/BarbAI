@@ -64,6 +64,17 @@ without needing separate hybrid-vs-discrete logic.
 
 ### Layered architecture
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/architecture-layers-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/diagrams/architecture-layers-light.svg" />
+    <img src="assets/diagrams/architecture-layers-light.svg" alt="Layered architecture: Interfaces, API, Agent Runtime with Tools, Model Runtime, Local LLM" width="100%" />
+  </picture>
+</p>
+
+<details>
+<summary>Text version</summary>
+
 ```text
 Interfaces (Desktop app / CLI / Web / API clients)
         ↓
@@ -75,6 +86,8 @@ Interfaces (Desktop app / CLI / Web / API clients)
         ↓
     Local LLM (GGUF, per active mode + hardware profile)
 ```
+
+</details>
 
 The agent loop itself: `LLM → tool call → tool result → LLM → ... → final
 response` — same shape as section 2's tool-calling test below, and the
